@@ -176,7 +176,7 @@ img {
 /* --- HERO SECTION (HOME) --- */
 .hero {
   background-color: var(--bg-dark);
-  background-image: linear-gradient(90deg, rgba(18, 18, 18, 0.92) 35%, rgba(18, 18, 18, 0.65) 68%, rgba(18, 18, 18, 0.25) 100%), url('../images/herobanner.png');
+  background-image: linear-gradient(90deg, rgba(18, 18, 18, 0.92) 35%, rgba(18, 18, 18, 0.65) 68%, rgba(18, 18, 18, 0.25) 100%), url('../images/herobanner2.png');
   background-size: cover;
   background-position: center;
   color: var(--white);
