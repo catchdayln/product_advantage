@@ -331,8 +331,8 @@ img {
   width: 100%;
   height: 220px;
   object-fit: cover;
-  border-radius: 6px;
-  margin-bottom: 28px;
+  border-radius: 0px;
+  margin-bottom: 14px;
   background-color: var(--bg-light);
 }
 
@@ -342,8 +342,8 @@ img {
   height: auto;
   object-fit: cover;
   object-position: center;
-  border-radius: 6px;
-  margin-bottom: 28px;
+  border-radius: 0px;
+  margin-bottom: 14px;
 }
 
 /* --- IMAGE PLACEHOLDERS (Swap with real <img> tags later) --- */
