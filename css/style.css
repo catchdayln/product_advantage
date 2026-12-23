@@ -340,6 +340,15 @@ img {
   background-color: #ffffff;
 }
 
+img[src*="productsbanner.png"] {
+  filter: brightness(1.06) contrast(1.08);
+}
+
+img[src*="dealersupplies.png"] {
+  object-fit: cover;
+  object-position: center;
+}
+
 /* --- IMAGE PLACEHOLDERS (Swap with real <img> tags later) --- */
 .img-placeholder {
   background: #242424;
