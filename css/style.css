@@ -332,8 +332,18 @@ img {
   height: 220px;
   object-fit: cover;
   border-radius: 6px;
-  margin-bottom: 18px;
+  margin-bottom: 28px;
   background-color: var(--bg-light);
+}
+
+#dealer-supplies .product-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 6px;
+  margin-bottom: 28px;
 }
 
 /* --- IMAGE PLACEHOLDERS (Swap with real <img> tags later) --- */
@@ -349,7 +359,7 @@ img {
   text-align: center;
   padding: 24px;
   min-height: 220px;
-  margin-bottom: 18px;
+  margin-bottom: 28px;
   font-size: 0.9rem;
 }
 
@@ -527,14 +537,4 @@ img {
   .hero {
     padding: 52px 0;
   }
-
-   #dealer-supplies .product-img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  height: auto;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 6px;
-  margin-bottom: 18px;
-}
 }
